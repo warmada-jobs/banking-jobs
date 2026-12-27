@@ -1,10 +1,10 @@
 # US Banking & Investment Jobs
 
-Open banking and investment roles at US employers: 88 banking and investment roles at 28 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=banking).** Last updated 2026-12-26.
+Open banking and investment roles at US employers: 89 banking and investment roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=banking).** Last updated 2026-12-27.
 
-All 88 are listed below. Browse the newest on [warmada.com/jobs/banking](https://warmada.com/jobs/banking?utm_source=github&utm_medium=list&utm_campaign=banking).
+All 89 are listed below. Browse the newest on [warmada.com/jobs/banking](https://warmada.com/jobs/banking?utm_source=github&utm_medium=list&utm_campaign=banking).
 
-**By city:** New York (36) · San Francisco (6) · Boston (3) · Austin (1) · Chicago (5) · Los Angeles (1) · Atlanta (1) · Dallas (3) · Houston (3) · Miami (2) · Remote (3) · Elsewhere in the US (24)
+**By city:** New York (36) · San Francisco (6) · Boston (3) · Austin (1) · Chicago (5) · Los Angeles (1) · Atlanta (1) · Dallas (3) · Houston (4) · Miami (2) · Remote (3) · Elsewhere in the US (24)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match banking and investment, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -106,13 +106,14 @@ A bad listing? Email hello@warmada.com with the link.
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Registered Wealth Management Client Associate | Dallas | Dec 22 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Dallas/Registered-Wealth-Management-Client-Associate_26046905) · [Find the hiring manager](https://warmada.com/job/bank-of-america-registered-wealth-management-client-associate-1ef7fde2-965b-4873-beea-72a262fc71c0?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - M&amp;A (Dallas) | Dallas, Texas | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dallas-Texas/XMLNAME-2028-Summer-Analyst-Program---M-A--Dallas-_R_1527539) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-m-and-a-dallas-724b859d-4922-4f98-836e-c286a036f080?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
-## Houston (3)
+## Houston (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=banking) | Commodity Markets &amp; Trading Strategy Consultant | Houston, 1301 Fannin, Corp | Dec 25 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Houston-1301-Fannin-Corp/Commodity-Markets---Trading-Strategy-Consultant_R00353826) · [Find the hiring manager](https://warmada.com/job/accenture-commodity-markets-and-trading-strategy-consultant-3f036a5f-2f0b-4ec4-83cb-3a5beab1ceca?utm_source=github&utm_medium=list&utm_campaign=banking) |
+| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=banking) | Commodity Markets &amp; Trading Strategy Manager | Houston, 1301 Fannin, Corp | Dec 25 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Houston-1301-Fannin-Corp/Commodity-Markets---Trading-Strategy-Manager_R00353830) · [Find the hiring manager](https://warmada.com/job/accenture-commodity-markets-and-trading-strategy-manager-6f7f57a2-52a7-4052-bdff-9688e004a5db?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [BP](https://warmada.com/companies/bp?utm_source=github&utm_medium=list&utm_campaign=banking) | Retail Power Supply Senior Trader | United States of America - Texas - Houston | Dec 18 | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/United-States-of-America---Texas---Houston/Retail-Supply-Trader_RQ116044) · [Find the hiring manager](https://warmada.com/job/bp-retail-power-supply-senior-trader-70fdbd7c-f627-4e22-92ee-94d4b5e4541f?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [TransGrid Energy](https://warmada.com/companies/transgrid-energy?utm_source=github&utm_medium=list&utm_campaign=banking) | Manager, Capital Markets – Financial Modeling | Houston, Texas, United States | Dec 16 | [Apply](https://jobs.ashbyhq.com/transgrid-energy/44b98db7-66c5-4315-9e37-d550dd2766e8) · [Find the hiring manager](https://warmada.com/job/transgrid-energy-manager-capital-markets-financial-modeling-cad0ac41-8379-49f2-b6f5-4369e5eecb53?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TransGrid Energy](https://warmada.com/companies/transgrid-energy?utm_source=github&utm_medium=list&utm_campaign=banking) | Power Trading Analyst | Houston, Texas, United States | Dec 13 | [Apply](https://jobs.ashbyhq.com/transgrid-energy/9f64cc66-8be0-4118-a92a-217c2ba6fad1) · [Find the hiring manager](https://warmada.com/job/transgrid-energy-power-trading-analyst-c0c41712-3b7e-40fb-a211-e13ec942801a?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
 ## Miami (2)
 
