@@ -1,16 +1,16 @@
 # US Banking & Investment Jobs
 
-Open banking and investment roles at US employers: 89 banking and investment roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=banking).** Last updated 2026-12-27.
+Open banking and investment roles at US employers: 80 banking and investment roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=banking).** Last updated 2026-12-28.
 
-All 89 are listed below. Browse the newest on [warmada.com/jobs/banking](https://warmada.com/jobs/banking?utm_source=github&utm_medium=list&utm_campaign=banking).
+All 80 are listed below. Browse the newest on [warmada.com/jobs/banking](https://warmada.com/jobs/banking?utm_source=github&utm_medium=list&utm_campaign=banking).
 
-**By city:** New York (36) · San Francisco (6) · Boston (3) · Austin (1) · Chicago (5) · Los Angeles (1) · Atlanta (1) · Dallas (3) · Houston (4) · Miami (2) · Remote (3) · Elsewhere in the US (24)
+**By city:** New York (31) · San Francisco (3) · Boston (3) · Austin (1) · Chicago (4) · Los Angeles (2) · Atlanta (1) · Dallas (2) · Houston (4) · Miami (2) · Remote (3) · Elsewhere in the US (24)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match banking and investment, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (36)
+## New York (31)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -45,22 +45,14 @@ A bad listing? Email hello@warmada.com with the link.
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Merrill Advisor Development Program - Financial Advisor- Partially Registered: SD Financial Market | New York | Dec 17 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Merrill-Advisor-Development-Program---Financial-Advisor--Partially-Registered--SD-Financial-Market_26037149) · [Find the hiring manager](https://warmada.com/job/bank-of-america-merrill-advisor-development-program-financial-advisor-partially-42594297-f541-46bf-90e0-ff073c693af6?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [TransGrid Energy](https://warmada.com/companies/transgrid-energy?utm_source=github&utm_medium=list&utm_campaign=banking) | Director, Capital Markets &amp; Structured Finance | New York | Dec 16 | [Apply](https://jobs.ashbyhq.com/transgrid-energy/5849b2ec-9b22-40ad-9804-2fef114211b7) · [Find the hiring manager](https://warmada.com/job/transgrid-energy-director-capital-markets-and-structured-finance-ab1762ec-91ef-4686-a214-532e26ef708d?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [West Monroe](https://warmada.com/companies/west-monroe?utm_source=github&utm_medium=list&utm_campaign=banking) | Senior Principal, Mergers &amp; Acquisitions (Energy &amp; Infrastructure) | Boston; Chicago; Dallas; Los Angeles; Minneapolis; New York; San Francisco; Seattle; United States; Washington, D.C. | Dec 16 | [Apply](https://westmonroe.com/careers/job-details-experienced-professionals?gh_jid=6296300004) · [Find the hiring manager](https://warmada.com/job/west-monroe-senior-principal-mergers-and-acquisitions-energy-and-infrastructure-c2d19170-72cd-419d-9a2c-8f282f636aef?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - Corporate Banking (New York) | New York, New York | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Corporate-Banking--New-York-_R_1527370) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-corporate-banking-new-york-247b9180-6bc6-498f-bbf4-4824b432dbcb?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program – Global Markets Sales, Trading (New York) | New York, New York | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Global-Markets-Sales--Trading--New-York-_R_1526976-1) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-global-markets-sales-trading-new-york-d7bfe33d-941e-4626-b309-11627db574de?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - Capital Markets (New York) | New York, New York | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Capital-Markets--New-York-_R_1527391) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-capital-markets-new-york-e62c13d5-3821-412f-8f4b-024698ecc1fe?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - Investment Banking, Generalist (New York) | New York, New York | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Generalist--New-York-_R_1527132) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-investment-banking-generalist-new-york-cfb146cc-c66a-48df-8592-da78faa4ea06?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - Investment Banking, Healthcare (New York) | New York, New York | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Healthcare--New-York-_R_1527378) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-investment-banking-healthcare-new-york-eca8d9e7-436a-41f5-905b-6eea9c0190ad?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
-## San Francisco (6)
+## San Francisco (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Merrill Wealth Management Client Associate – Advisor Development Program: San Francisco Market | San Francisco | Dec 23 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/San-Francisco/Merrill-Wealth-Management-Client-Associate---Advisor-Development-Program--San-Francisco-Market_26047090) · [Find the hiring manager](https://warmada.com/job/bank-of-america-merrill-wealth-management-client-associate-advisor-development-p-653b490d-56fa-4630-a3c5-e154ad9fd0e2?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=banking) | Associate Wealth Advisor (San Francisco Bay Area) | San Francisco | Dec 22 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5515460008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-associate-wealth-advisor-san-francisco-bay-area-8e74f74b-c45c-4dc6-b522-764b23d0aac6?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [Chime](https://warmada.com/companies/chime?utm_source=github&utm_medium=list&utm_campaign=banking) | Senior Capital Markets Associate | San Francisco, CA, USA | Dec 16 | [Apply](https://boards.greenhouse.io/chime/jobs/8985589002?gh_jid=8985589002) · [Find the hiring manager](https://warmada.com/job/chime-senior-capital-markets-associate-0d14127d-f366-40c3-9cdc-3eeddad19947?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program – Investment Banking, Technology (San Francisco) | San Francisco, California | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Technology--San-Francisco--_R_1527629-1) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-investment-banking-technology-san-francisco-36fcde83-f294-47f9-ba26-d29c01d70de4?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - Investment Banking, Healthcare (San Francisco) | San Francisco, California | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Healthcare--San-Francisco-_R_1527538) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-investment-banking-healthcare-san-francisco-6cdbd2ec-6c12-471b-9f57-24b3f1b2a0a7?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program – Investment Banking, Consumer (San Francisco) | San Francisco, California | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Consumer--San-Francisco-_R_1527537) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-investment-banking-consumer-san-francisco-ae2a8217-0cf0-421c-8235-5bb1eea426c1?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
 ## Boston (3)
 
@@ -76,7 +68,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Base Power Company](https://warmada.com/companies/base-power-company?utm_source=github&utm_medium=list&utm_campaign=banking) | Power Trader | Austin, TX | Dec 21 | [Apply](https://jobs.ashbyhq.com/base-power/dd151cc3-4e6b-4d59-952a-4158d64b87d5) · [Find the hiring manager](https://warmada.com/job/base-power-company-power-trader-23831740-491f-4566-ac35-af036ad103aa?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
-## Chicago (5)
+## Chicago (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -84,13 +76,13 @@ A bad listing? Email hello@warmada.com with the link.
 | Akuna Capital | Quantitative Researcher - Strategy Research, Options Trading | Chicago, IL | Dec 21 | [Apply](https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866) · [Find the hiring manager](https://warmada.com/job/akuna-capital-quantitative-researcher-strategy-research-options-trading-a33e90e1-3171-415e-87b7-5046e7ae648a?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Credit Officer, Global Wealth &amp; Investment Management | Chicago | Dec 19 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Credit-Officer--Global-Wealth---Investment-Management_26046718) · [Find the hiring manager](https://warmada.com/job/bank-of-america-credit-officer-global-wealth-and-investment-management-e21755f6-cbeb-4c76-8f6e-7212a0ab90f6?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Investment Consultant II - Merrill Premium | Chicago | Dec 15 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Investment-Consultant-II---Merrill-Premium_26045778) · [Find the hiring manager](https://warmada.com/job/bank-of-america-investment-consultant-ii-merrill-premium-9ae6170f-e5ea-4cc8-9bf2-496529f0a53b?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [DRW](https://warmada.com/companies/drw?utm_source=github&utm_medium=list&utm_campaign=banking) | Discover DRW Trading | Chicago | Dec 14 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8470757) · [Find the hiring manager](https://warmada.com/job/drw-discover-drw-trading-faa276e9-c1fc-4cee-bab3-52904d401141?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
-## Los Angeles (1)
+## Los Angeles (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Credit Officer II - Registered - Global Wealth &amp; Investment Management - Securities Based Lending Specialist - Los Angeles | Los Angeles | Dec 18 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Los-Angeles/Credit-Officer-II---Registered---Global-Wealth---Investment-Banking---Securities-Based-Lending-Specialist---Los-Angeles_26031767) · [Find the hiring manager](https://warmada.com/job/bank-of-america-credit-officer-ii-registered-global-wealth-and-investment-manage-bba473f2-791f-415e-8b7e-85027c2a7492?utm_source=github&utm_medium=list&utm_campaign=banking) |
+| [The Trade Desk](https://warmada.com/companies/the-trade-desk?utm_source=github&utm_medium=list&utm_campaign=banking) | Senior Trading Specialist | Los Angeles | Dec 15 | [Apply](https://job-boards.greenhouse.io/thetradedesk/jobs/5326171007) · [Find the hiring manager](https://warmada.com/job/the-trade-desk-senior-trading-specialist-01603b50-016b-4d12-ba56-1ef2ad9056f0?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
 ## Atlanta (1)
 
@@ -98,13 +90,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Aprio](https://warmada.com/companies/aprio?utm_source=github&utm_medium=list&utm_campaign=banking) | Senior Manager, Growth \| Wealth Management | Atlanta, GA | Dec 19 | [Apply](https://jobs.lever.co/Aprio/4f29b093-f3a3-47ca-85d0-af891a3e0efa) · [Find the hiring manager](https://warmada.com/job/aprio-senior-manager-growth-wealth-management-6e3d59fd-1c77-4c82-b50c-0bf4dbf750ad?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
-## Dallas (3)
+## Dallas (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | Corporate Banking Senior Relationship Manager | Remote Dallas (TX) | Dec 24 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Remote-Dallas-TX/Corporate-Banking-Senior-Relationship-Manager_R_1528882) · [Find the hiring manager](https://warmada.com/job/td-corporate-banking-senior-relationship-manager-5dcee0be-27ca-40ed-b08b-59ccc7b3ddc4?utm_source=github&utm_medium=list&utm_campaign=banking) |
 | [Bank of America](https://warmada.com/companies/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=banking) | Registered Wealth Management Client Associate | Dallas | Dec 22 | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Dallas/Registered-Wealth-Management-Client-Associate_26046905) · [Find the hiring manager](https://warmada.com/job/bank-of-america-registered-wealth-management-client-associate-1ef7fde2-965b-4873-beea-72a262fc71c0?utm_source=github&utm_medium=list&utm_campaign=banking) |
-| [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=banking) | 2028 Summer Analyst Program - M&amp;A (Dallas) | Dallas, Texas | Dec 14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dallas-Texas/XMLNAME-2028-Summer-Analyst-Program---M-A--Dallas-_R_1527539) · [Find the hiring manager](https://warmada.com/job/td-2028-summer-analyst-program-m-and-a-dallas-724b859d-4922-4f98-836e-c286a036f080?utm_source=github&utm_medium=list&utm_campaign=banking) |
 
 ## Houston (4)
 
